@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Politomorphism Engine — components and methods</title>
+<meta name="description" content="The components of the Politomorphism Engine: the Social Resonance Model (SRM), the Symbolic Coherence Index (ISC), the Entropic Equilibrium Function (EEF), the Political Fragmentation Model (PFM), the Legitimacy Dynamics Engine (LDE) and Metapolitical Calibration (MC), with the paper that defines each.">
+<meta name="author" content="Gabriel Florin Șerban">
+<link rel="canonical" href="https://politomorphism.org/engine/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Politomorphism Engine — components and methods">
+<meta property="og:description" content="The components of the Politomorphism Engine: the Social Resonance Model (SRM), the Symbolic Coherence Index (ISC), the Entropic Equilibrium Function (EEF), the Political Fragmentation Model (PFM), the Legitimacy Dynamics Engine (LDE) and Metapolitical Calibration (MC), with the paper that defines each.">
+<meta property="og:url" content="https://politomorphism.org/engine/">
+<meta property="og:image" content="https://politomorphism.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Politomorphism", "item": "https://politomorphism.org/"}, {"@type": "ListItem", "position": 2, "name": "The engine", "item": "https://politomorphism.org/engine/"}]}
+</script>
+<style>
+:root{--bg:#0b1630;--panel:#101f40;--text:#e8ebf2;--muted:#a9b2c7;--gold:#c9a24a;--line:#233559}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 Georgia,"Times New Roman",serif}
+a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+a:hover,a:focus{border-bottom-color:var(--gold)}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.top{padding:22px 0;border-bottom:1px solid var(--line);font:15px/1.4 system-ui,Arial,sans-serif;color:var(--muted)}
+.label{font:600 12px/1 system-ui,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:18px 0 14px;font-weight:700}
+.bar{width:64px;height:4px;background:var(--gold);margin:22px 0}
+h2{font-size:23px;margin:0 0 14px;font-weight:700}
+h3{font:600 13px/1 system-ui,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:30px 0 10px}
+header{padding:48px 0 30px;border-bottom:1px solid var(--line)}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+p{margin:0 0 16px}
+.muted{color:var(--muted)}
+.lead{font-size:20px}
+.note{background:var(--panel);border-left:3px solid var(--gold);padding:14px 18px;font-size:16px;color:var(--muted)}
+.eq{background:var(--panel);padding:16px 18px;font:17px/1.7 "Cambria Math",Georgia,serif;overflow-x:auto}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;font:16px/1.4 system-ui,Arial,sans-serif;padding:0;margin:0;list-style:none}
+ul.works{list-style:none;margin:0;padding:0}
+ul.works li{padding:11px 0;border-top:1px solid var(--line)}
+ul.works li:first-child{border-top:0}
+ul.works .meta{display:block;font:14px/1.4 system-ui,Arial,sans-serif;color:var(--muted);margin-top:4px}
+footer{padding:36px 0 56px;font:14px/1.6 system-ui,Arial,sans-serif;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="/">Politomorphism</a> &rsaquo; The engine</div></div>
+<header><div class="wrap">
+<div class="label">Computational Political Anthropology</div>
+<h1>The Politomorphism Engine</h1>
+<div class="bar"></div>
+<p class="lead">Six components, each measuring one property of a political symbol or of a political system, and each defined in its own working paper. This page is the map.</p>
+</div></header>
+<main class="wrap">
+<section>
+<h2>What the engine is</h2>
+<p>The Politomorphism Engine is a set of components that each measure one property of a political symbol or of a political system, and that are meant to be read together. Every component is published as a separate working paper, with its method stated before the data are examined, and with null results reported as null results.</p>
+<p class="note">The components below are research proposals under empirical validation, not established instruments. Each links to the working paper that defines it.</p>
+</section>
+
+<section>
+<h2>SRM — Social Resonance Model</h2>
+<p>SRM scores how strongly a political symbol resonates at a given moment. It combines four measurable dimensions of symbol diffusion, penalises semantic instability through exponential decay, and normalises against the total activity of the symbolic field.</p>
+<p class="eq">SRM(s,t) = &Sigma; [ V(s,t) &middot; A(s,t) &middot; e<sup>&minus;&lambda;D(s,t)</sup> &middot; N(s,t) ] / Z(t)</p>
+<p>V is viral velocity, A affective weight, D semantic drift, N network reach, &lambda; the decay rate, and Z(t) the normalising sum across all symbols active at time t. The decay parameter &lambda; and the drift term D each have their own measurement paper.</p>
+<ul class="works">
+<li><a href="/papers/social-resonance-model-22-symbol-periods/">Politomorphism and the Social Resonance Model: Quantifying Political Symbolic Fragmentation Across 22 Symbol-Periods</a><span class="meta">The framework paper</span></li>
+<li><a href="/papers/lambda-event-bound-temporal-concentration/">Event-Bound Temporal Concentration and Baseline Distortion: Identifying the Lambda Parameter</a><span class="meta">Measuring &lambda;</span></li>
+<li><a href="/papers/semantic-drift-pipeline/">Operationalizing Semantic Drift (D): Polysemy Entropy and Intra-contextual Incoherence</a><span class="meta">Measuring D</span></li>
+</ul>
+<h3>Cases</h3>
+<ul class="works">
+<li><a href="/papers/javier-milei-sustained-electoral-burst/">The Sustained Electoral Burst of Javier Milei</a></li>
+<li><a href="/papers/imran-khan-2018-electoral-surge/">Electoral Victory Surge: the Imran Khan 2018 Symbol</a></li>
+</ul>
+</section>
+
+<section>
+<h2>ISC — Symbolic Coherence Index</h2>
+<p>ISC measures how coherent a political actor's symbolic output is: whether the symbols an actor uses hold together or pull apart. It is the fourth component of the engine, and it has been computed empirically on Romanian parties.</p>
+<ul class="works">
+<li><a href="/papers/symbolic-coherence-index/">The Symbolic Coherence Index (ISC) as the Fourth Component of the Politomorphism Engine</a></li>
+<li><a href="/papers/isc-romania-2020/">First Empirical Computation of the ISC: PSD, PNL and USR, Romania 2020</a></li>
+<li><a href="/papers/isc-null-result-romania-2019-2024/">The ISC Does Not Predict Electoral Support in Romania 2019-2024 — a null result</a></li>
+</ul>
+</section>
+
+<section>
+<h2>EEF, PFM, LDE and MC</h2>
+<p>Three further components complete the engine. The Entropic Equilibrium Function (EEF) measures systemic instability. The Political Fragmentation Model (PFM) formalises how fragmentation propagates through a political system. The Legitimacy Dynamics Engine (LDE) models how legitimacy is gained and lost over time. Metapolitical Calibration (MC) describes strategic adaptation across the engine. The adaptive layer that couples several of these is set out in its own paper.</p>
+<ul class="works">
+<li><a href="/papers/coupling-srm-eef-isc/">Coupling SRM, EEF, and ISC: The Adaptive Layer of the Politomorphism Engine</a></li>
+</ul>
+<p class="muted">The papers defining EEF, PFM, LDE and MC on their own are listed on <a href="https://ssrn.com/author=6192814">SSRN</a> and <a href="https://orcid.org/0009-0000-2266-3356">ORCID</a>. They are being revised and are not yet listed here individually.</p>
+</section>
+
+<section>
+<h2>The defensive layer</h2>
+<p>Alongside the measurement components there is a defensive line: detecting political manipulation in text, with explicit abstention when the evidence is weak, and with construct-validity checks that ask whether a detector reads manipulation or merely vocabulary. The code is open.</p>
+<ul class="works">
+<li><a href="https://github.com/politomorphism/politomorphism-defense">politomorphism-defense</a><span class="meta">Zero-shot false-dilemma detection, technique classification with abstention, contrastive-pairs benchmarks</span></li>
+<li><a href="https://github.com/politomorphism/politomorphism-multimodel">politomorphism-multimodel</a><span class="meta">Pre-registered multi-model study of the explicit-implicit gap in false-dilemma detection</span></li>
+</ul>
+</section>
+
+<section style="border-bottom:0">
+<h2>How the work is done</h2>
+<p>Tests are specified before the data are examined. Where a hypothesis fails, the failure is published rather than dropped: three of the papers listed on this site are pre-specified tests that returned null results, and one is a feasibility audit written before any coefficient was estimated. Limitations are stated in the papers themselves.</p>
+<p><a href="/papers/">See all working papers</a> &middot; <a href="/">Back to the project page</a></p>
+</section>
+</main>
+<footer><div class="wrap">Politomorphism Engine · Computational Political Anthropology · politomorphism.org · <a href="mailto:contact@politomorphism.org">contact@politomorphism.org</a></div></footer>
+</body>
+</html>
