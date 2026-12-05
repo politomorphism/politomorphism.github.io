@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Operationalizing Semantic Drift (D) in the Social Resonance Model:... | Politomorphism</title>
-<meta name="description" content="A measurement paper that describes a transparent and reproducible pipeline for Semantic Drift (D) in the Social Resonance Model, based on polysemy entropy and intra-contextual incoherence. Working paper by Gabriel Florin Șerban, 2026, SSRN 10.2139/ssrn.6583879. Not peer reviewed.">
+<meta name="description" content="The Social Resonance Model (SRM) positions Semantic Drift (D) in an exponential role within its core formula, making D the dominant determinant of final resonance scores. Yet D has remained the least formally defined component of the framework: computed implicitly, never fully auditable, and not… Working paper by Șerban, G. F., 2026. Not peer reviewed.">
 <meta name="author" content="Gabriel Florin Șerban">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.svg">
@@ -16,14 +16,14 @@
 <meta name="citation_abstract_html_url" content="https://doi.org/10.2139/ssrn.6583879">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Operationalizing Semantic Drift (D) in the Social Resonance Model: A Transparent, Reproducible Pipeline Based on Polysemy Entropy and Intra-contextual Incoherence">
-<meta property="og:description" content="A measurement paper that describes a transparent and reproducible pipeline for Semantic Drift (D) in the Social Resonance Model, based on polysemy entropy and intra-contextual incoherence.">
+<meta property="og:description" content="The Social Resonance Model (SRM) positions Semantic Drift (D) in an exponential role within its core formula, making D the dominant determinant of final resonance scores. Yet D has remained the least formally defined component of the framework: computed…">
 <meta property="og:image" content="https://politomorphism.org/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://politomorphism.org/papers/semantic-drift-pipeline/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Operationalizing Semantic Drift (D) in the Social Resonance Model: A Transparent, Reproducible Pipeline Based on Polysemy Entropy and Intra-contextual Incoherence","name":"Operationalizing Semantic Drift (D) in the Social Resonance Model: A Transparent, Reproducible Pipeline Based on Polysemy Entropy and Intra-contextual Incoherence","description":"A measurement paper that describes a transparent and reproducible pipeline for Semantic Drift (D) in the Social Resonance Model, based on polysemy entropy and intra-contextual incoherence.","author":{"@type":"Person","name":"Gabriel Florin Șerban","url":"https://politomorphism.org/","sameAs":"https://orcid.org/0009-0000-2266-3356"},"datePublished":"2026","inLanguage":"en","identifier":"10.2139/ssrn.6583879","sameAs":"https://doi.org/10.2139/ssrn.6583879","url":"https://politomorphism.org/papers/semantic-drift-pipeline/","genre":"Working paper","isPartOf":{"@type":"WebSite","name":"Politomorphism","url":"https://politomorphism.org/"}}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Operationalizing Semantic Drift (D) in the Social Resonance Model: A Transparent, Reproducible Pipeline Based on Polysemy Entropy and Intra-contextual Incoherence","name":"Operationalizing Semantic Drift (D) in the Social Resonance Model: A Transparent, Reproducible Pipeline Based on Polysemy Entropy and Intra-contextual Incoherence","description":"The Social Resonance Model (SRM) positions Semantic Drift (D) in an exponential role within its core formula, making D the dominant determinant of final resonance scores. Yet D has remained the least formally defined component of the framework: computed implicitly, never fully auditable, and not reproducible without access to unpublished pipeline details. This paper resolves that gap by proposing…","author":{"@type":"Person","name":"Gabriel Florin Șerban","url":"https://politomorphism.org/","sameAs":"https://orcid.org/0009-0000-2266-3356"},"datePublished":"2026","inLanguage":"en","identifier":"10.2139/ssrn.6583879","sameAs":"https://doi.org/10.2139/ssrn.6583879","url":"https://politomorphism.org/papers/semantic-drift-pipeline/","genre":"Working paper","isPartOf":{"@type":"WebSite","name":"Politomorphism","url":"https://politomorphism.org/"}}
 </script>
 <style>
 :root{--bg:#0b1630;--panel:#101f40;--text:#e8ebf2;--muted:#a9b2c7;--gold:#c9a24a;--line:#233559}
@@ -66,11 +66,12 @@ footer{padding:36px 0 56px;font:14px/1.6 system-ui,Arial,sans-serif;color:var(--
 </header>
 <main class="wrap">
 <section>
-<h2>About this paper</h2>
-<p>A measurement paper that describes a transparent and reproducible pipeline for Semantic Drift (D) in the Social Resonance Model, based on polysemy entropy and intra-contextual incoherence.</p>
+<h2>Abstract</h2>
+<p>The Social Resonance Model (SRM) positions Semantic Drift (D) in an exponential role within its core formula, making D the dominant determinant of final resonance scores. Yet D has remained the least formally defined component of the framework: computed implicitly, never fully auditable, and not reproducible without access to unpublished pipeline details. This paper resolves that gap by proposing a transparent, two-component operationalization: D = α·PE + (1−α)·ICI, where PE (Polysemy Entropy) captures topical breadth via Jensen-Shannon Divergence on LDA topic distributions (Blei et al., 2003; Lin, 1991), and ICI (Intra-contextual Incoherence) captures framing divergence via mean pairwise cosine distance on sentence embeddings (Reimers &amp; Gurevych, 2019). We demonstrate that this decomposition is theoretically necessary: PE and ICI measure sociologically distinct phenomena whose conflation obscures diagnostic information. A sensitivity analysis across twelve validated SRM cases reveals that measurement error in D of ±0.05 produces score intervals ranging from ±6% (λ=2) to ±132% (λ=65), establishing that Flash Viral SRM scores cannot be interpreted as point estimates. Three falsifiable hypotheses are derived from the decomposition and tested against the existing dataset. A Python implementation compatible with the current GitHub Actions pipeline is provided.</p>
 <p>It is part of Politomorphism, an open research project in Computational Political Anthropology that measures symbolic resonance, symbolic coherence and legitimacy dynamics. The full text and the author's abstract are on SSRN.</p>
 <p><a class="btn" href="https://doi.org/10.2139/ssrn.6583879">Read the paper (doi:10.2139/ssrn.6583879)</a></p>
 <p class="note">This is a working paper and preprint. It has not been peer reviewed.</p>
+<p class="muted" style="font:14px/1.6 system-ui,Arial,sans-serif;margin-top:14px">Keywords: Semantic Drift, Polysemy Entropy, Intra-contextual Incoherence, Social Resonance Model, Politomorphism, reproducibility, LDA, sentence embeddings, sensitivity analysis, computational social science</p>
 </section>
 <section>
 <h2>How to cite</h2>

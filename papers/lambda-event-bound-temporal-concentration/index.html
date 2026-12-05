@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Event-Bound Temporal Concentration and Baseline Distortion: A... | Politomorphism</title>
-<meta name="description" content="A measurement paper on how the Lambda parameter of the Social Resonance Model can be identified across platforms, with attention to event-bound temporal concentration and baseline distortion. Working paper by Gabriel Florin Șerban, 2026, SSRN 10.2139/ssrn.6712538. Not peer reviewed.">
+<meta name="description" content="This paper develops a cross-platform identification strategy for the lambda (λ) temporal decay parameter of the Social Resonance Model (SRM = V × A × e^(−λD) × N). Rather than treating the comparison between Google Trends and Wikipedia pageviews as a robustness check, we frame it as a signal… Working paper by Șerban, G. F., 2026. Not peer reviewed.">
 <meta name="author" content="Gabriel Florin Șerban">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.svg">
@@ -16,14 +16,14 @@
 <meta name="citation_abstract_html_url" content="https://doi.org/10.2139/ssrn.6712538">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Event-Bound Temporal Concentration and Baseline Distortion: A Cross-Platform Identification of the Lambda Parameter in the Social Resonance Model">
-<meta property="og:description" content="A measurement paper on how the Lambda parameter of the Social Resonance Model can be identified across platforms, with attention to event-bound temporal concentration and baseline distortion.">
+<meta property="og:description" content="This paper develops a cross-platform identification strategy for the lambda (λ) temporal decay parameter of the Social Resonance Model (SRM = V × A × e^(−λD) × N). Rather than treating the comparison between Google Trends and Wikipedia pageviews as a…">
 <meta property="og:image" content="https://politomorphism.org/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://politomorphism.org/papers/lambda-event-bound-temporal-concentration/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Event-Bound Temporal Concentration and Baseline Distortion: A Cross-Platform Identification of the Lambda Parameter in the Social Resonance Model","name":"Event-Bound Temporal Concentration and Baseline Distortion: A Cross-Platform Identification of the Lambda Parameter in the Social Resonance Model","description":"A measurement paper on how the Lambda parameter of the Social Resonance Model can be identified across platforms, with attention to event-bound temporal concentration and baseline distortion.","author":{"@type":"Person","name":"Gabriel Florin Șerban","url":"https://politomorphism.org/","sameAs":"https://orcid.org/0009-0000-2266-3356"},"datePublished":"2026","inLanguage":"en","identifier":"10.2139/ssrn.6712538","sameAs":"https://doi.org/10.2139/ssrn.6712538","url":"https://politomorphism.org/papers/lambda-event-bound-temporal-concentration/","genre":"Working paper","isPartOf":{"@type":"WebSite","name":"Politomorphism","url":"https://politomorphism.org/"}}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Event-Bound Temporal Concentration and Baseline Distortion: A Cross-Platform Identification of the Lambda Parameter in the Social Resonance Model","name":"Event-Bound Temporal Concentration and Baseline Distortion: A Cross-Platform Identification of the Lambda Parameter in the Social Resonance Model","description":"This paper develops a cross-platform identification strategy for the lambda (λ) temporal decay parameter of the Social Resonance Model (SRM = V × A × e^(−λD) × N). Rather than treating the comparison between Google Trends and Wikipedia pageviews as a robustness check, we frame it as a signal decomposition problem: observed attention A(t) = S(t) + B, where S(t) is the event-driven spike component…","author":{"@type":"Person","name":"Gabriel Florin Șerban","url":"https://politomorphism.org/","sameAs":"https://orcid.org/0009-0000-2266-3356"},"datePublished":"2026","inLanguage":"en","identifier":"10.2139/ssrn.6712538","sameAs":"https://doi.org/10.2139/ssrn.6712538","url":"https://politomorphism.org/papers/lambda-event-bound-temporal-concentration/","genre":"Working paper","isPartOf":{"@type":"WebSite","name":"Politomorphism","url":"https://politomorphism.org/"}}
 </script>
 <style>
 :root{--bg:#0b1630;--panel:#101f40;--text:#e8ebf2;--muted:#a9b2c7;--gold:#c9a24a;--line:#233559}
@@ -66,11 +66,14 @@ footer{padding:36px 0 56px;font:14px/1.6 system-ui,Arial,sans-serif;color:var(--
 </header>
 <main class="wrap">
 <section>
-<h2>About this paper</h2>
-<p>A measurement paper on how the Lambda parameter of the Social Resonance Model can be identified across platforms, with attention to event-bound temporal concentration and baseline distortion.</p>
+<h2>Abstract</h2>
+<p>This paper develops a cross-platform identification strategy for the lambda (λ) temporal decay parameter of the Social Resonance Model (SRM = V × A × e^(−λD) × N). Rather than treating the comparison between Google Trends and Wikipedia pageviews as a robustness check, we frame it as a signal decomposition problem: observed attention A(t) = S(t) + B, where S(t) is the event-driven spike component and B ≥ 0 is a constant biographical baseline. We derive analytically that any non-zero B produces a closed-form upward bias in the avg/peak estimator, implying λ_wiki &lt; λ_trends — a bias that is monotonically increasing in the baseline-to-peak ratio B/S₀.</p>
+<p>Three propositions formalize this: Proposition 1 establishes that B &gt; 0 implies downward bias in λ_wiki; Proposition 2 establishes consistency under vanishing baseline (B → 0); Proposition 3 establishes that estimation error is a monotonic function of the signal share θ = S₀/(S₀ + B). Together, these make empirical divergence between platforms a derivable prediction rather than an observation.</p>
+<p>We operationalize an a priori classification of 10 symbol-periods as event-bound (θ ≈ 1, B ≈ 0) or encyclopedic (θ ≪ 1, B &gt; 0), based on analysis window duration and Wikipedia baseline variability — criteria established independently of λ values. All 10 directional predictions are confirmed: event-bound symbols converge (mean Δ% = 25.0%); encyclopedic symbols diverge (mean Δ% = 69.0%). Cross-platform divergence is not evidence of measurement inconsistency but of predictable baseline-induced attenuation bias. When baseline attention is negligible, λ converges across independent data sources, identifying a structurally stable parameter of event-driven temporal concentration.</p>
 <p>It is part of Politomorphism, an open research project in Computational Political Anthropology that measures symbolic resonance, symbolic coherence and legitimacy dynamics. The full text and the author's abstract are on SSRN.</p>
 <p><a class="btn" href="https://doi.org/10.2139/ssrn.6712538">Read the paper (doi:10.2139/ssrn.6712538)</a></p>
 <p class="note">This is a working paper and preprint. It has not been peer reviewed.</p>
+<p class="muted" style="font:14px/1.6 system-ui,Arial,sans-serif;margin-top:14px">Keywords: Social Resonance Model; lambda identification; temporal decay; signal decomposition; baseline distortion; Wikipedia pageviews; Google Trends; event-bound attention; measurement theory; computational political science; Politomorphism</p>
 </section>
 <section>
 <h2>How to cite</h2>
